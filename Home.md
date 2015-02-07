@@ -14,7 +14,7 @@ collections/     	# Model files, for each Meteor.Collection(*)
 private/                # Private files
 public/                 # Public files
 
-server/			# Server folder
+server/			  # Server folder
     fixtures/           # Meteor.Collection fixtures defined
     lib/                # Server side library folder
     publications/       # Collection publications(*)
