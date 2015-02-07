@@ -1,0 +1,1 @@
+Skriveri omkring vores tilgang til Javascript 
