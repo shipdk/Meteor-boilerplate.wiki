@@ -6,7 +6,7 @@ Startup package for Meteor.js.
 
 > Note: Bourbon will fail after a reset. To fix this, just restart Meteor.
 
-#Installed Packages
+###Installed Packages
 * aldeed:Collection2
 * fourseven:scss
 * iron:router
