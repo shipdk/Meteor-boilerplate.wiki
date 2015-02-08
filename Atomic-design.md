@@ -10,46 +10,48 @@ Referencer
 http://atomicdesign.bradfrost.com/chapter-2/
 
 
-###Added Orion-Cli
+###Atomic Design Orion Cli
+
+
 
 ```bash
-$ orion generate view
+$ orion generate atom, molecule, organism, template, page
 ```
-Adds view.html + view.js
+Adds name.html + name.scss + name.js
 
-
-```bash
-$ orion generate routes
+```html
+<template name="name">
+    <p>name</p>
+</template>
 ```
-Adds route.js
+```scss
+/*------------------------------------*\
+    #name
+\*------------------------------------*/
 
+@import "../../init";
 
-```bash
-$ orion generate model
+.name {
+
+}
+
 ```
-Adds model.js + publication.js
+```js
+Template['name'].helpers({
+});
 
+Template['name'].events({
+});
 
-```bash
-$ orion generate module
 ```
-Adds module.scss + module.html + module.js
-
 
 ```bash
-$ orion generate scss
-```
-Adds stylesheet.scss
-
-
-```bash
-$ orion generate layout
+$ orion generate collection
 ```
 Adds layout.html
 
 
 ```bash
-$ orion generate common
+$ orion generate route
 ```
 Adds common.html
-
