@@ -24,6 +24,7 @@ Adds name.html + name.scss + name.js
     <p>name</p>
 </template>
 ```
+
 ```scss
 /*------------------------------------*\
     #name
@@ -36,6 +37,7 @@ Adds name.html + name.scss + name.js
 }
 
 ```
+
 ```js
 Template['name'].helpers({
 });
@@ -44,6 +46,8 @@ Template['name'].events({
 });
 
 ```
+
+###To do:
 
 ```bash
 $ orion generate collection
