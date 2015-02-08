@@ -10,5 +10,5 @@ http://css-tricks.com/sass-style-guide/
 The generel grid setup is:
 http://neat.bourbon.io/
 
-Handle media queries with:
+Media queries handler:
 https://github.com/sass-mq/sass-mq
