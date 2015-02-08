@@ -7,6 +7,7 @@ client/ 		# Client folder
     compatibility/      # Libraries which create a global variable
     lib/                # Libraries which create a global variable
     organism/           # Meant for components, such as form and more(*)
+    organism/           # Meant for components, such as form and more(*)
     molecule/	        # Contains all molecule(*)
     atoms/	        # Contains all atoms(*)
 
