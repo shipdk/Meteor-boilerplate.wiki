@@ -59,3 +59,9 @@ Adds layout.html
 $ orion generate route
 ```
 Adds common.html
+
+
+### Style sheet generator 
+* List all atoms
+* List all Molecules
+* Sets organismes in different views with different text ect.
