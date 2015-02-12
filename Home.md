@@ -28,7 +28,7 @@ client/                 # Client folder
         pages/          # Meant for a complete page view (*)
         templates/      # Meant for templates, such as header, lists and more(*)
         organism/       # Meant for organism, such as form and more(*)
-        molecule/	# Contains all molecule(*)
+        molecule/       # Contains all molecule(*)
         atoms/          # Contains all atoms(*)
 
 collections/            # Collection files for each Meteor.Collection(*)
